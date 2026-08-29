@@ -4,3 +4,4 @@ def ali():
     return "ali muhamad"
 def hello():
     return "Hello GitHub!"
+print(hello)

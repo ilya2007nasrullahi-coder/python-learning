@@ -5,3 +5,5 @@ def ali():
 def hello():
     return "Hello GitHub!"
 print(hello)
+def add(a, b):
+    return a + b
